@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NOSTRIFY - Degrees Beyond Borders</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== 1. TOP MENU ===== -->
+  <header>
+    <h2 class="logo">NOSTRIFY</h2>
+    <nav>
+      <a href="#how">How it works</a>
+      <a href="#roadmap">Sample roadmap</a>
+      <a href="#why">Why us</a>
+      <a href="#partners">Partners</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="button small" href="#waitlist">Join the waitlist</a>
+  </header>
+
+  <!-- ===== 2. HERO ===== -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Your degree should work wherever you do.</h1>
+      <p>
+        Having a foreign diploma recognised is slow and different in every country.
+        Nostrify shows you where your degree is valid, what is missing,
+        and what to do next.
+      </p>
+      <a class="button" href="#waitlist">Join the waitlist</a>
+      <a class="button outline" href="#roadmap">See a sample roadmap</a>
+
+      <div class="mini-boxes">
+        <div><b>Is it regulated?</b><br>Know if you need a licence</div>
+        <div><b>Who decides?</b><br>Find the right authority</div>
+        <div><b>What is next?</b><br>Steps, documents, time, cost</div>
+      </div>
+    </div>
+
+    <!-- small preview card on the right -->
+    <div class="preview">
+      <b>Engineer: Azerbaijan to Germany</b>
+      <p class="percent">40% done</p>
+      <div class="step done"><b>Check your university</b><br>Free, online</div>
+      <div class="step done"><b>Certified translations</b><br>Sworn translator</div>
+      <div class="step now"><b>Statement of Comparability</b><br>In progress</div>
+      <div class="step"><b>Apply to the chamber</b><br>Next</div>
+      <small>Sample data for illustration</small>
+    </div>
+  </section>
+
+  <!-- ===== 3. PROBLEM ===== -->
+  <section class="gray">
+    <h2>Talent gets lost at the border</h2>
+    <p>
+      Recognition rules change by country and profession, and the information is
+      spread over many official websites. One wrong document can cost months.
+    </p>
+    <div class="boxes">
+      <div class="box"><h3>Skills left unused</h3><p>Many skilled immigrants work below their qualification.</p></div>
+      <div class="box"><h3>No clear start</h3><p>Is the job regulated? Who checks the diploma? In what order?</p></div>
+      <div class="box"><h3>Costly detours</h3><p>People study again for no reason or lose time on wrong paperwork.</p></div>
+    </div>
+  </section>
+
+  <!-- ===== 4. HOW IT WORKS ===== -->
+  <section id="how">
+    <h2>How it works</h2>
+    <p>Four steps from "Will my diploma count?" to a plan you can follow.</p>
+    <div class="boxes">
+      <div class="box"><h3>1. Create your profile</h3><p>Your profession, university, target country and language level.</p></div>
+      <div class="box"><h3>2. Get an assessment</h3><p>See if your job is regulated and which authority checks your diploma.</p></div>
+      <div class="box"><h3>3. Follow your roadmap</h3><p>Ordered steps with documents, time, cost and official links.</p></div>
+      <div class="box"><h3>4. Track progress</h3><p>See what is done and get reminders before deadlines.</p></div>
+    </div>
+  </section>
+
+  <!-- ===== 5. SAMPLE ROADMAP (with 2 buttons) ===== -->
+  <section id="roadmap" class="gray">
+    <h2>Sample roadmap</h2>
+    <p>An engineer from Azerbaijan who wants to work in Germany. Pick a view.</p>
+
+    <button class="tab active" id="btn-full">Full roadmap</button>
+    <button class="tab" id="btn-docs">Documents only</button>
+
+    <!-- view 1 -->
+    <div id="view-full">
+      <div class="alert"><b>The job title is protected.</b> You can work as an engineer,
+        but you need approval to use the title "Ingenieur".</div>
+      <div class="step done"><h3>Check your university in a database</h3><p>Free, online</p></div>
+      <div class="step done"><h3>Get certified translations</h3><p>Sworn translator, about 1 week</p></div>
+      <div class="step now"><h3>Request a Statement of Comparability</h3><p>About 200 EUR, about 3 months</p></div>
+      <div class="step"><h3>Apply to the chamber of engineers</h3><p>Fees depend on the state</p></div>
+    </div>
+
+    <!-- view 2 (hidden at start) -->
+    <div id="view-docs" class="hidden">
+      <div class="step"><input type="checkbox" checked> Passport copy</div>
+      <div class="step"><input type="checkbox" checked> Diploma and transcript</div>
+      <div class="step"><input type="checkbox"> Certified translations</div>
+      <div class="step"><input type="checkbox"> CV in the local format</div>
+      <div class="step"><input type="checkbox"> Proof of language level</div>
+      <div class="step"><input type="checkbox"> Application form</div>
+    </div>
+
+    <small>Simplified for illustration, not legal advice. Always confirm with the official authority.</small>
+  </section>
+
+  <!-- ===== 6. WHY US ===== -->
+  <section id="why">
+    <h2>What makes Nostrify different</h2>
+    <p>Useful tools exist, but each covers one country or one profession. We bring the whole journey together.</p>
+    <div class="boxes">
+      <div class="box"><h3>Many professions</h3><p>Not a single-job tool</p></div>
+      <div class="box"><h3>Many countries</h3><p>Not tied to one destination</p></div>
+      <div class="box"><h3>Personal roadmap</h3><p>Built from your profile</p></div>
+      <div class="box"><h3>Partners</h3><p>Courses, translators and jobs in one place</p></div>
+    </div>
+
+    <table>
+      <tr><th>Solution</th><th>What it does</th><th>Limit</th></tr>
+      <tr><td>Government portals</td><td>Official process information</td><td>One country only</td></tr>
+      <tr><td>Evaluation services</td><td>Evaluate your diploma</td><td>Not a full roadmap</td></tr>
+      <tr><td>Single-job tools</td><td>Licensing steps for one job</td><td>One profession only</td></tr>
+      <tr class="me"><td>Nostrify</td><td>Roadmap, checklist, reminders</td><td>Starts with 4 jobs and 3 countries</td></tr>
+    </table>
+
+    <h2>Launching with a small pilot</h2>
+    <div class="boxes">
+      <div class="box"><h3>Professions</h3><p>Nurse, Engineer, Teacher, Doctor</p></div>
+      <div class="box"><h3>Destinations</h3><p>Germany, Canada, United Kingdom</p></div>
+      <div class="box"><h3>First users from</h3><p>Azerbaijan, Türkiye, India, Nigeria</p></div>
+    </div>
+  </section>
+
+  <!-- ===== 7. PARTNERS ===== -->
+  <section id="partners" class="gray">
+    <h2>Partners we are building with</h2>
+    <p>When something is missing, the right help should be one click away.</p>
+    <div class="boxes">
+      <div class="box"><h3>Language schools</h3><p>Bridge courses and exam prep</p></div>
+      <div class="box"><h3>Translators</h3><p>Sworn and notarised translations</p></div>
+      <div class="box"><h3>Immigration lawyers</h3><p>Expert help when needed</p></div>
+      <div class="box"><h3>Universities</h3><p>Support for graduates</p></div>
+      <div class="box"><h3>Employers</h3><p>Verified international candidates</p></div>
+    </div>
+    <p>Want to work with us?</p>
+    <a class="button" href="#contact">Get in touch</a>
+  </section>
+
+  <!-- ===== 8. WAITLIST FORM ===== -->
+  <section id="waitlist">
+    <h2>Join the waitlist</h2>
+    <p>Be among the first to get a personal roadmap when the pilot starts.</p>
+    <ul>
+      <li>Early access to your roadmap</li>
+      <li>A free first assessment</li>
+      <li>Updates when your country is added</li>
+    </ul>
+
+    <form id="form">
+      <input type="text" placeholder="Full name" required />
+      <input type="email" placeholder="Email" required />
+      <select required>
+        <option value="">Profession</option>
+        <option>Nurse</option><option>Engineer</option>
+        <option>Teacher</option><option>Doctor</option><option>Other</option>
+      </select>
+      <input type="text" placeholder="Where did you study?" required />
+      <select required>
+        <option value="">Where do you want recognition?</option>
+        <option>Germany</option><option>Canada</option>
+        <option>United Kingdom</option><option>Another country</option>
+      </select>
+      <label><input type="checkbox" required> I agree that Nostrify may store these details to contact me about the pilot.</label>
+      <button type="submit" class="button">Join the waitlist</button>
+      <p id="thanks"></p>
+    </form>
+  </section>
+
+  <!-- ===== 9. CONTACT ===== -->
+  <section id="contact" class="gray">
+    <h2>Contact</h2>
+    <p>Questions about recognition, partnerships or employer access? Write to us.</p>
+    <p><b>Email:</b> jalamanova@gmail.comm</p>
+    <p><b>For partners and employers:</b> use the email above and write "Partnership" in the subject.</p>
+  </section>
+
+  <!-- ===== 10. FOOTER ===== -->
+  <footer>
+    <p><b>Guidance, not legal advice.</b> Decisions are made by official authorities.</p>
+    <p><b>Your data</b> is used only to build your roadmap and is never shared without your consent.</p>
+    <p>© 2026 Nostrify · Student project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
